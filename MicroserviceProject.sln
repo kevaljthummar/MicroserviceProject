@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Microservices", "Microservices", "{73CA8144-EED4-49CF-BF15-7AE0E947D075}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductMicroservice", "ProductMicroservice\ProductMicroservice.csproj", "{A739A7C6-8A6F-4CFF-BCF1-32CBFA5F5B95}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UserMicroservice", "UserMicroservice\UserMicroservice.csproj", "{8E650488-625C-4333-9079-C3012C254D9D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OcelotAPIGateway", "OcelotAPIGateway\OcelotAPIGateway.csproj", "{477A26EA-0076-4FC4-855E-84FF05FA3BF6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A739A7C6-8A6F-4CFF-BCF1-32CBFA5F5B95}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A739A7C6-8A6F-4CFF-BCF1-32CBFA5F5B95}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A739A7C6-8A6F-4CFF-BCF1-32CBFA5F5B95}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A739A7C6-8A6F-4CFF-BCF1-32CBFA5F5B95}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8E650488-625C-4333-9079-C3012C254D9D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8E650488-625C-4333-9079-C3012C254D9D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8E650488-625C-4333-9079-C3012C254D9D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8E650488-625C-4333-9079-C3012C254D9D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{477A26EA-0076-4FC4-855E-84FF05FA3BF6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{477A26EA-0076-4FC4-855E-84FF05FA3BF6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{477A26EA-0076-4FC4-855E-84FF05FA3BF6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{477A26EA-0076-4FC4-855E-84FF05FA3BF6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{A739A7C6-8A6F-4CFF-BCF1-32CBFA5F5B95} = {73CA8144-EED4-49CF-BF15-7AE0E947D075}
+		{8E650488-625C-4333-9079-C3012C254D9D} = {73CA8144-EED4-49CF-BF15-7AE0E947D075}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B961D346-A9F3-4F71-B2B7-0995E4F4FC94}
+	EndGlobalSection
+EndGlobal
